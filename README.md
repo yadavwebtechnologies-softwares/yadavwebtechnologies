@@ -60,3 +60,16 @@ Built to establish a digital presence for an independently operated web developm
 Yadav Subba
 
 GitHub: https://github.com/yadavwebtechnologies-softwares
+## Website Screenshots
+
+### Homepage
+![Homepage](screenshots/home.png)
+
+### Services
+![Services](screenshots/services.png)
+
+### Portfolio
+![Portfolio](screenshots/portfolio.png)
+
+### Contact
+![Contact](screenshots/contact.png)
